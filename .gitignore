@@ -13,3 +13,6 @@ __pycache__/
 .mypy_cache/
 .env
 logs/
+
+CLAUDE.md
+.claude/
